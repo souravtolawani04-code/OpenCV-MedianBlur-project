@@ -12,6 +12,11 @@ After that, the program shows both the original image and the blurred image.
 ## Technologies Used
 - Python
 - OpenCV
+
+# How to run this code
+- Go to vs code or any code editor
+- import cv2
+- Paste the given code
   
 This project helped me understand basic image processing in OpenCV.
 
